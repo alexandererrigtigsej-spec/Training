@@ -1,0 +1,15 @@
+<!doctype html><html lang="da"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>HTX & Ironman Planner</title>
+<link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon.png"><meta name="theme-color" content="#071226">
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#071226;color:#fff;font:16px/1.5 -apple-system,system-ui,sans-serif}
+main{max-width:720px;margin:auto;padding:calc(16px + env(safe-area-inset-top)) 16px 130px}h1{font-size:2rem;letter-spacing:-.02em}h2{font-size:1.05rem}
+section{background:#0e1d38;border-radius:18px;padding:4px 16px 16px;margin:12px 0}small{display:block;color:#a9bbd8}
+.row{display:flex;gap:10px;justify-content:space-between;padding:10px;border-left:3px solid #4d8dff;margin:6px 0}
+.homework,.deadline{border-color:#b69cff}.personal{border-color:#fff}.activity{border-color:#35e0d0}.rest{border-color:#7486a8}
+button,input,select{font:inherit;color:#fff;background:#172b4f;border:1px solid #2b4470;border-radius:10px;padding:8px;min-height:40px}
+input[type=checkbox]{min-height:0}button[aria-pressed=true]{background:#1f64c8}label{display:block;margin:8px 0}meter{width:100%}
+form{display:grid;gap:8px}.drop{border:2px dashed #35e0d0;border-radius:14px;padding:20px;text-align:center}.drop input{width:100%}
+#tabs{position:fixed;bottom:0;left:0;right:0;display:grid;grid-template-columns:repeat(4,1fr);background:#050d1c;padding:4px 4px calc(4px + env(safe-area-inset-bottom))}
+#tabs button{background:none;border:0;font-size:.75rem}#tabs [aria-current=true]{color:#35e0d0}
+.month{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}.month button{padding:4px}.dim{opacity:.4}i{display:flex;height:6px;gap:2px;justify-content:center}u{width:5px;border-radius:3px;border-left:5px solid #4d8dff}.seg{display:flex;gap:6px;flex-wrap:wrap}
+</style><main></main><nav id="tabs"></nav><script src="lib.js"></script><script src="app.js"></script></html>
